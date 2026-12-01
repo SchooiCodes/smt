@@ -1,1 +1,2 @@
-Title: Removed accidental MegaTemp exe placement in setup
+Title: Organize apps into categories (long awaited)
+Description: Replace the flat app list with eight category menus

@@ -417,147 +417,283 @@ call logo.bat
 echo.
 echo Apps
 echo ====
-echo Choose an app:
+echo Choose a category:
 call :sgbo
-echo 1. SuperF4 %findstring%
-echo 2. Geek Uninstaller %findstring%
-echo 3. Command Prompt %findstring%
-echo 4. Powershell %findstring%
-echo 5. Powershell 7 %findstring%
-echo 6. Powershell (Installer for devices that don't have it) %findstring%
-echo 7. Fastfetch %findstring%
-echo 8. Git %findstring%
-echo 9. Winget %findstring%
-echo 10. Chris Titus Tool %findstring%
-echo 11. Wintoys %findstring%
-echo 12. Windows PC Manager %findstring%
-echo 13. f.lux %findstring%
-echo 14. Chrome %findstring%
-echo 15. Spotify (No Ads) [OLD, USE SPICETIFY (58) INSTEAD] %findstring%
-echo 16. Firefox %findstring%
-echo 17. 7zip %findstring%
-echo 18. Telegram %findstring%
-echo 19. Malwarebytes %findstring%
-echo 20. Notepad++ %findstring%
-echo 21. ShareX %findstring%
-echo 22. qBittorrent %findstring%
-echo 23. Paint.NET %findstring%
-echo 24. Everything %findstring%
-echo 25. Github Desktop %findstring%
-echo 26. Ultimate Windows Tweaker %findstring%
-echo 27. Recuva %findstring%
-echo 28. Process Hacker %findstring%
-echo 29. Winaero Tweaker %findstring%
-echo 30. Discord %findstring%
-echo 31. Vencord %findstring%
-echo 32. IrfanView %findstring%
-echo 33. Playit.gg %findstring%
-echo 34. Prism Launcher %findstring%
-echo 35. SKLauncher %findstring%
-echo 36. Blip %findstring%
-echo 37. CapCut Pro (free, guide included) %findstring%
-echo 38. RustDesk %findstring%
-echo 39. AnyDesk %findstring%
-echo 40. Win10 Widgets + Rainmeter 4.0 %findstring%
-echo 41. Rainmeter %findstring%
-echo 42. Node.js %findstring%
-echo 43. pnpm %findstring%
-echo 44. Python Install Manager %findstring%
-echo 45. Chocolatey (choco, package manager) %findstring%
-echo 46. Scoop (package manager) %findstring%
-echo 47. Proton VPN %findstring%
-echo 48. Stacher7 %findstring%
-echo 49. Bitdefender Free %findstring%
-echo 50. Logitech G HUB %findstring%
-echo 51. Steam %findstring%
-echo 52. Hydra Launcher %findstring%
-echo 53. ExifCleaner %findstring%
-echo 54. Keyviz %findstring%
-echo 55. OBS Studio %findstring%
-echo 56. Audacity %findstring%
-echo 57. Spotify %findstring%
-echo 58. Spicetify (Spotify with no ads + enhancements) %findstring%
-echo 59. WakaTime for Windows %findstring%
-echo 60. Windhawk %findstring%
-echo 61. VS Code %findstring%
-echo 62. uv %findstring%
-echo 63. Supermium (Chromium fork for legacy machines) %findstring%
-echo 64. K-Lite Codec Pack Standard %findstring%
-echo 65. Lightshot %findstring%
-echo 66. Revo Uninstaller %findstring%
+echo 1. System Administration
+echo 2. Optimizations and Tweaks
+echo 3. Internet
+echo 4. Media
+echo 5. Miscellaneous
+echo 6. Privacy and Security
+echo 7. Gaming
+echo 8. Development
 echo.
 set /p appch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%appch%"=="B" cls & goto tools
 if /i "%appch%"=="C" set findstring=
 if "%appch%"=="/" set /p "findstring=Enter search term: "
 if "%appch%"=="/" set findstring=^| find /I "%findstring%"
-if "%appch%"=="1" start Apps\SuperF4.bat
-if "%appch%"=="2" start Apps\geek.bat
-if "%appch%"=="3" start cmd & cd %olddir%
-if "%appch%"=="4" start Apps\powershell & cd %olddir%
-if "%appch%"=="5" start Apps\ps7.bat
-if "%appch%"=="6" start Apps\pswin7.bat
-if "%appch%"=="7" start Apps\fastfetch.bat
-if "%appch%"=="8" start Apps\git.bat
-if "%appch%"=="9" start Apps\wg.bat
-if "%appch%"=="10" start Apps\ctt.bat
-if "%appch%"=="11" start Apps\wintoys.bat
-if "%appch%"=="12" start Apps\pcm.bat
-if "%appch%"=="13" start Apps\flux.bat
-if "%appch%"=="14" start Apps\chrome.bat
-if "%appch%"=="15" start Apps\bts.bat
-if "%appch%"=="16" start Apps\firefox.bat
-if "%appch%"=="17" start Apps\7z.bat
-if "%appch%"=="18" start Apps\telegram.bat
-if "%appch%"=="19" start Apps\mbam.bat
-if "%appch%"=="20" start Apps\npp.bat
-if "%appch%"=="21" start Apps\sharex.bat
-if "%appch%"=="22" start Apps\qbt.bat
-if "%appch%"=="23" start Apps\pdn.bat
-if "%appch%"=="24" start Apps\evt.bat
-if "%appch%"=="25" start Apps\gitd.bat
-if "%appch%"=="26" start Apps\uwt.bat
-if "%appch%"=="27" start Apps\rcv.bat
-if "%appch%"=="28" start Apps\pch.bat
-if "%appch%"=="29" start Apps\wat.bat
-if "%appch%"=="30" start Apps\dc.bat
-if "%appch%"=="31" start Apps\vc.bat
-if "%appch%"=="32" start Apps\ifv.bat
-if "%appch%"=="33" start Apps\plt.bat
-if "%appch%"=="34" start Apps\psm.bat
-if "%appch%"=="35" start Apps\skl.bat
-if "%appch%"=="36" start Apps\blip.bat
-if "%appch%"=="37" start Apps\cc.bat
-if "%appch%"=="38" start Apps\rdk.bat
-if "%appch%"=="39" start Apps\adk.bat
-if "%appch%"=="40" start Apps\w10wr4.bat
-if "%appch%"=="41" start Apps\rmt.bat
-if "%appch%"=="42" start Apps\njs.bat
-if "%appch%"=="43" start Apps\pnpm.bat
-if "%appch%"=="44" start Apps\pim.bat
-if "%appch%"=="45" start Apps\getchoco.bat
-if "%appch%"=="46" start Apps\getscoop.bat
-if "%appch%"=="47" start Apps\pvpn.bat
-if "%appch%"=="48" start Apps\st7.bat
-if "%appch%"=="49" start Apps\bit.bat
-if "%appch%"=="50" start Apps\lgh.bat
-if "%appch%"=="51" start Apps\stm.bat
-if "%appch%"=="52" start Apps\hyd.bat
-if "%appch%"=="53" start Apps\exf.bat
-if "%appch%"=="54" start Apps\kvz.bat
-if "%appch%"=="55" start Apps\obs.bat
-if "%appch%"=="56" start Apps\aud.bat
-if "%appch%"=="57" start Apps\spt.bat
-if "%appch%"=="58" start Apps\spct.bat
-if "%appch%"=="59" start Apps\wkt.bat
-if "%appch%"=="60" start Apps\whk.bat
-if "%appch%"=="61" start Apps\vsc.bat
-if "%appch%"=="62" start Apps\uv.bat
-if "%appch%"=="63" start Apps\spm.bat
-if "%appch%"=="64" start Apps\klc.bat
-if "%appch%"=="65" start Apps\lst.bat
-if "%appch%"=="66" start Apps\rvu.bat
+if "%appch%"=="1" goto sysapps
+if "%appch%"=="2" goto twapps
+if "%appch%"=="3" goto netapps
+if "%appch%"=="4" goto medapps
+if "%appch%"=="5" goto miscapps
+if "%appch%"=="6" goto privapps
+if "%appch%"=="7" goto gameapps
+if "%appch%"=="8" goto devapps
 goto apps
+
+:sysapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> System Administration
+cls
+call logo.bat
+echo.
+echo System Administration
+echo =====================
+echo Choose a tool:
+call :gbo
+echo 1. Geek Uninstaller %findstring%
+echo 2. Revo Uninstaller %findstring%
+echo 3. Command Prompt %findstring%
+echo 4. Powershell %findstring%
+echo 5. Powershell 7 %findstring%
+echo 6. Powershell (Installer for devices that don't have it) %findstring%
+echo 7. Winget %findstring%
+echo 8. Chocolatey (choco, package manager) %findstring%
+echo 9. Scoop (package manager) %findstring%
+echo 10. Process Hacker %findstring%
+echo 11. RustDesk %findstring%
+echo 12. AnyDesk %findstring%
+echo.
+set /p sysappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%sysappch%"=="B" cls & goto apps
+if "%sysappch%"=="1" start Apps\geek.bat
+if "%sysappch%"=="2" start Apps\rvu.bat
+if "%sysappch%"=="3" start cmd & cd %olddir%
+if "%sysappch%"=="4" start Apps\powershell & cd %olddir%
+if "%sysappch%"=="5" start Apps\ps7.bat
+if "%sysappch%"=="6" start Apps\pswin7.bat
+if "%sysappch%"=="7" start Apps\wg.bat
+if "%sysappch%"=="8" start Apps\getchoco.bat
+if "%sysappch%"=="9" start Apps\getscoop.bat
+if "%sysappch%"=="10" start Apps\pch.bat
+if "%sysappch%"=="11" start Apps\rdk.bat
+if "%sysappch%"=="12" start Apps\adk.bat
+goto sysapps
+
+:twapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Optimizations and Tweaks
+cls
+call logo.bat
+echo.
+echo Optimizations and Tweaks
+echo ========================
+echo Choose a tool:
+call :gbo
+echo 1. Wintoys %findstring%
+echo 2. Windows PC Manager %findstring%
+echo 3. Chris Titus Tool %findstring%
+echo 4. Ultimate Windows Tweaker %findstring%
+echo 5. Winaero Tweaker %findstring%
+echo 6. Windhawk %findstring%
+echo.
+set /p twappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%twappch%"=="B" cls & goto apps
+if "%twappch%"=="1" start Apps\wintoys.bat
+if "%twappch%"=="2" start Apps\pcm.bat
+if "%twappch%"=="3" start Apps\ctt.bat
+if "%twappch%"=="4" start Apps\uwt.bat
+if "%twappch%"=="5" start Apps\wat.bat
+if "%twappch%"=="6" start Apps\whk.bat
+goto twapps
+
+:netapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Internet
+cls
+call logo.bat
+echo.
+echo Internet
+echo ========
+echo Choose a tool:
+call :gbo
+echo 1. Chrome %findstring%
+echo 2. Firefox %findstring%
+echo 3. Supermium (Chromium fork for legacy machines) %findstring%
+echo 4. Telegram %findstring%
+echo 5. Discord %findstring%
+echo 6. Vencord %findstring%
+echo 7. qBittorrent %findstring%
+echo.
+set /p netappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%netappch%"=="B" cls & goto apps
+if "%netappch%"=="1" start Apps\chrome.bat
+if "%netappch%"=="2" start Apps\firefox.bat
+if "%netappch%"=="3" start Apps\spm.bat
+if "%netappch%"=="4" start Apps\telegram.bat
+if "%netappch%"=="5" start Apps\dc.bat
+if "%netappch%"=="6" start Apps\vc.bat
+if "%netappch%"=="7" start Apps\qbt.bat
+goto netapps
+
+:medapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Media
+cls
+call logo.bat
+echo.
+echo Media
+echo =====
+echo Choose a tool:
+call :gbo
+echo 1. Audacity %findstring%
+echo 2. Spotify %findstring%
+echo 3. Spotify (No Ads) [OLD, USE SPICETIFY (4) INSTEAD] %findstring%
+echo 4. Spicetify (Spotify with no ads + enhancements) %findstring%
+echo 5. ShareX %findstring%
+echo 6. Lightshot %findstring%
+echo 7. Paint.NET %findstring%
+echo 8. IrfanView %findstring%
+echo 9. CapCut Pro (free, guide included) %findstring%
+echo 10. Stacher7 %findstring%
+echo 11. OBS Studio %findstring%
+echo 12. K-Lite Codec Pack Standard %findstring%
+echo.
+set /p medappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%medappch%"=="B" cls & goto apps
+if "%medappch%"=="1" start Apps\aud.bat
+if "%medappch%"=="2" start Apps\spt.bat
+if "%medappch%"=="3" start Apps\bts.bat
+if "%medappch%"=="4" start Apps\spct.bat
+if "%medappch%"=="5" start Apps\sharex.bat
+if "%medappch%"=="6" start Apps\lst.bat
+if "%medappch%"=="7" start Apps\pdn.bat
+if "%medappch%"=="8" start Apps\ifv.bat
+if "%medappch%"=="9" start Apps\cc.bat
+if "%medappch%"=="10" start Apps\st7.bat
+if "%medappch%"=="11" start Apps\obs.bat
+if "%medappch%"=="12" start Apps\klc.bat
+goto medapps
+
+:miscapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Miscellaneous
+cls
+call logo.bat
+echo.
+echo Miscellaneous
+echo =============
+echo Choose a tool:
+call :gbo
+echo 1. SuperF4 %findstring%
+echo 2. Fastfetch %findstring%
+echo 3. 7zip %findstring%
+echo 4. Notepad++ %findstring%
+echo 5. Everything %findstring%
+echo 6. Recuva %findstring%
+echo 7. Blip %findstring%
+echo 8. Win10 Widgets + Rainmeter 4.0 %findstring%
+echo 9. Rainmeter %findstring%
+echo 10. Keyviz %findstring%
+echo 11. f.lux %findstring%
+echo.
+set /p miscappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%miscappch%"=="B" cls & goto apps
+if "%miscappch%"=="1" start Apps\SuperF4.bat
+if "%miscappch%"=="2" start Apps\fastfetch.bat
+if "%miscappch%"=="3" start Apps\7z.bat
+if "%miscappch%"=="4" start Apps\npp.bat
+if "%miscappch%"=="5" start Apps\evt.bat
+if "%miscappch%"=="6" start Apps\rcv.bat
+if "%miscappch%"=="7" start Apps\blip.bat
+if "%miscappch%"=="8" start Apps\w10wr4.bat
+if "%miscappch%"=="9" start Apps\rmt.bat
+if "%miscappch%"=="10" start Apps\kvz.bat
+if "%miscappch%"=="11" start Apps\flux.bat
+goto miscapps
+
+:privapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Media
+cls
+call logo.bat
+echo.
+echo Privacy and Security
+echo ====================
+echo Choose a tool:
+call :gbo
+echo 1. Malwarebytes %findstring%
+echo 2. Proton VPN %findstring%
+echo 3. Bitdefender Free %findstring%
+echo 4. ExifCleaner %findstring%
+echo.
+set /p privappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%privappch%"=="B" cls & goto apps
+if "%privappch%"=="1" start Apps\mbam.bat
+if "%privappch%"=="2" start Apps\pvpn.bat
+if "%privappch%"=="3" start Apps\bit.bat
+if "%privappch%"=="4" start Apps\exf.bat
+goto privapps
+
+:gameapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Gaming
+cls
+call logo.bat
+echo.
+echo Gaming
+echo ======
+echo Choose a tool:
+call :gbo
+echo 1. Playit.gg %findstring%
+echo 2. Prism Launcher %findstring%
+echo 3. SKLauncher %findstring%
+echo 4. Logitech G HUB %findstring%
+echo 5. Steam %findstring%
+echo 6. Hydra Launcher %findstring%
+echo.
+set /p gameappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%gameappch%"=="B" cls & goto apps
+if "%gameappch%"=="1" start Apps\plt.bat
+if "%gameappch%"=="2" start Apps\psm.bat
+if "%gameappch%"=="3" start Apps\skl.bat
+if "%gameappch%"=="4" start Apps\lgh.bat
+if "%gameappch%"=="5" start Apps\stm.bat
+if "%gameappch%"=="6" start Apps\hyd.bat
+goto gameapps
+
+:devapps
+if "%resizing%"=="true" mode con cols=80 lines=34
+title [SMT ^| %version%] Tools ^> Apps ^> Development
+cls
+call logo.bat
+echo.
+echo Development
+echo ===========
+echo Choose a tool:
+call :gbo
+echo 1. Git %findstring%
+echo 2. Github Desktop %findstring%
+echo 3. Node.js %findstring%
+echo 4. pnpm %findstring%
+echo 5. Python Install Manager %findstring%
+echo 6. WakaTime for Windows %findstring%
+echo 7. VS Code %findstring%
+echo 8. uv %findstring%
+echo.
+set /p devappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
+if /i "%devappch%"=="B" cls & goto apps
+if "%devappch%"=="1" start Apps\git.bat
+if "%devappch%"=="2" start Apps\gitd.bat
+if "%devappch%"=="3" start Apps\njs.bat
+if "%devappch%"=="4" start Apps\pnpm.bat
+if "%devappch%"=="5" start Apps\pim.bat
+if "%devappch%"=="6" start Apps\wkt.bat
+if "%devappch%"=="7" start Apps\vsc.bat
+if "%devappch%"=="8" start Apps\uv.bat
+goto devapps
 
 :ddisc
 title [SMT ^| %version%] Tools ^> Danger Zone ^> Disclaimer
