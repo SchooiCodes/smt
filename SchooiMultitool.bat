@@ -742,6 +742,7 @@ echo 14. Chris Titus Tool
 echo 15. Tron
 echo 16. Update Every App
 echo 17. System Diagnostics Report (perfmon)
+echo 18. Battery Report (powercfg)
 echo.
 set /p sysch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%sysch%"=="B" cls & goto tools
@@ -765,6 +766,7 @@ if "%sysch%"=="14" start apps\ctt.bat
 if "%sysch%"=="15" start tron.bat
 if "%sysch%"=="16" start updall.bat
 if "%sysch%"=="17" start perfmon /report
+if "%sysch%"=="18" start /MIN /WAIT powercfg /batteryreport & "%USERPROFILE%\battery-report.html"
 goto sysadmin
         
 :utils
