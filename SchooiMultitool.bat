@@ -1089,6 +1089,8 @@ type ..\updatelogs.txt
 echo.%RESET%
 echo Check out the %BRIGHT_CYAN%credits%RESET%, and type "%BRIGHT_CYAN%sc%RESET%" on the main menu for %BRIGHT_CYAN%secret commands%RESET%! :)
 echo https://github.com/%GRADIENT_GITHUB%/smt
+echo https://instagram.com/%GRADIENT_INSTAGRAM%
+echo https://tiktok.com/@%GRADIENT_TIKTOK%
 echo https://youtube.com/@%GRADIENT_YOUTUBE%
 echo https://discord.com/users/749226175687295028 (%GRADIENT_DISCORD%)
 echo (c) %GRADIENT_SCHOOI% 2026

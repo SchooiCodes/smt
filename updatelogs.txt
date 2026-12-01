@@ -1,2 +1,2 @@
-Title: Organize apps into categories (long awaited)
-Description: Replace the flat app list with eight category menus
+Title: Add Instagram and TikTok links
+Description: Add social links for Instagram and TikTok to the credits screen, including gradient and plain-text display variables for both colored and text-only modes.
