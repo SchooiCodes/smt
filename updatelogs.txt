@@ -1,2 +1,2 @@
-Title: Add Instagram and TikTok links
-Description: Add social links for Instagram and TikTok to the credits screen, including gradient and plain-text display variables for both colored and text-only modes.
+Title: Adjust console sizes for menu screens
+Description: Update console dimensions across compatibility, feedback, tools, settings, and other screens to better fit their content.

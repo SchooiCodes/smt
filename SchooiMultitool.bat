@@ -239,7 +239,7 @@ cls
 goto rpoint
 
 :compatibility
-if "%resizing%"=="true" mode con cols=85 lines=19
+if "%resizing%"=="true" mode con cols=88 lines=19
 title [SMT ^| %version%] Compatibility Issue
 cls
 call logo.bat
@@ -253,7 +253,7 @@ goto start
 
 :feedback
 set "feedbackprompted=true"
-if "%resizing%"=="true" mode con cols=75 lines=16
+if "%resizing%"=="true" mode con cols=80 lines=20
 title [SMT ^| %version%] Feedback Request
 cls
 call logo.bat
@@ -362,7 +362,7 @@ REM cls
 REM goto Tools
 
 :tools
-if "%resizing%"=="true" mode con cols=80 lines=33
+if "%resizing%"=="true" mode con cols=80 lines=32
 title [SMT ^| %version%] Tools
 cls
 call logo.bat
@@ -410,7 +410,7 @@ REM if /i "%rpoint%"=="Y" start autorespo.bat
 REM cls
 
 :apps
-if "%resizing%"=="true" mode con cols=80 lines=71
+if "%resizing%"=="true" mode con cols=80 lines=32
 title [SMT ^| %version%] Tools ^> Apps
 cls
 call logo.bat
@@ -483,7 +483,7 @@ if "%sysappch%"=="12" start Apps\adk.bat
 goto sysapps
 
 :twapps
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=28
 title [SMT ^| %version%] Tools ^> Apps ^> Optimizations and Tweaks
 cls
 call logo.bat
@@ -510,7 +510,7 @@ if "%twappch%"=="6" start Apps\whk.bat
 goto twapps
 
 :netapps
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=29
 title [SMT ^| %version%] Tools ^> Apps ^> Internet
 cls
 call logo.bat
@@ -578,7 +578,7 @@ if "%medappch%"=="12" start Apps\klc.bat
 goto medapps
 
 :miscapps
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=33
 title [SMT ^| %version%] Tools ^> Apps ^> Miscellaneous
 cls
 call logo.bat
@@ -615,7 +615,7 @@ if "%miscappch%"=="11" start Apps\flux.bat
 goto miscapps
 
 :privapps
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=26
 title [SMT ^| %version%] Tools ^> Apps ^> Media
 cls
 call logo.bat
@@ -638,7 +638,7 @@ if "%privappch%"=="4" start Apps\exf.bat
 goto privapps
 
 :gameapps
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=28
 title [SMT ^| %version%] Tools ^> Apps ^> Gaming
 cls
 call logo.bat
@@ -665,7 +665,7 @@ if "%gameappch%"=="6" start Apps\hyd.bat
 goto gameapps
 
 :devapps
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=30
 title [SMT ^| %version%] Tools ^> Apps ^> Development
 cls
 call logo.bat
@@ -696,6 +696,7 @@ if "%devappch%"=="8" start Apps\uv.bat
 goto devapps
 
 :ddisc
+if "%resizing%"=="true" mode con cols=98 lines=25
 title [SMT ^| %version%] Tools ^> Danger Zone ^> Disclaimer
 set "dotheyknow="
 cls
@@ -800,7 +801,7 @@ REM if /i "%perfch%"=="B" cls & goto tools
 REM goto Performance
 
 :fixes
-if "%resizing%"=="true" mode con cols=80 lines=27
+if "%resizing%"=="true" mode con cols=80 lines=28
 title [SMT ^| %version%] Tools ^> Fixes
 cls
 call logo.bat
@@ -852,7 +853,7 @@ if "%crackch%"=="5" start pc.bat
 goto cracks
     
 :sysadmin
-if "%resizing%"=="true" mode con cols=80 lines=38
+if "%resizing%"=="true" mode con cols=80 lines=42
 title [SMT ^| %version%] Tools ^> System Administration
 cls
 call logo.bat
@@ -906,7 +907,7 @@ if "%sysch%"=="18" start /MIN /WAIT powercfg /batteryreport & "%USERPROFILE%\bat
 goto sysadmin
         
 :utils
-if "%resizing%"=="true" mode con cols=80 lines=40
+if "%resizing%"=="true" mode con cols=80 lines=41
 title [SMT ^| %version%] Tools ^> Utilities
 cls
 call logo.bat
@@ -979,6 +980,7 @@ if "%funch%"=="3" start sut.bat
 goto fun
 
 :settings
+if "%resizing%"=="true" mode con cols=80 lines=30
 FOR /F "tokens=* delims=" %%x in ('call ini.bat /i devsettings /s Visuals config\settings.ini') do set "devset=%%x"
 set "usetc=0"
 title [SMT ^| %version%] Settings
@@ -1149,7 +1151,7 @@ pause >nul
 goto start
 
 :pirated
-if "%resizing%"=="true" mode con cols=80 lines=16
+if "%resizing%"=="true" mode con cols=80 lines=15
 if "%CD:~0,3%"=="C:\" if exist "C:\Program Files\Schooi's Multitool\needed_file.schm" goto rpoint
 if exist "%CD:~0,2%\needed_file.schm" goto rpoint
 if exist "setup.bat" goto setup
@@ -1161,7 +1163,7 @@ pause >nul
 exit
 
 :color
-if "%resizing%"=="true" mode con cols=100 lines=26
+if "%resizing%"=="true" mode con cols=100 lines=19
 cls
 call logo.bat
 color %color%
@@ -1203,7 +1205,7 @@ timeout 3 >nul
 goto start
 
 :secrets
-if "%resizing%"=="true" mode con cols=80 lines=30
+if "%resizing%"=="true" mode con cols=80 lines=42
 title [SMT ^| %version%] Secrets
 cls
 call logo.bat
@@ -1241,7 +1243,7 @@ pause >nul
 goto start
 
 :credits
-if "%resizing%"=="true" mode con cols=117 lines=32
+if "%resizing%"=="true" mode con cols=120 lines=30
 title [SMT ^| %version%] Credits
 cls
 call logo.bat
