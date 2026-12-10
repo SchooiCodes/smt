@@ -1,2 +1,1 @@
-Title: Adjust console sizes for menu screens
-Description: Update console dimensions across compatibility, feedback, tools, settings, and other screens to better fit their content.
+Title: Added Bitwarden

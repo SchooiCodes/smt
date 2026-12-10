@@ -628,6 +628,7 @@ echo 1. Malwarebytes %findstring%
 echo 2. Proton VPN %findstring%
 echo 3. Bitdefender Free %findstring%
 echo 4. ExifCleaner %findstring%
+echo 5. Bitwarden %findstring%
 echo.
 set /p privappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%privappch%"=="B" cls & goto apps
@@ -635,6 +636,7 @@ if "%privappch%"=="1" start Apps\mbam.bat
 if "%privappch%"=="2" start Apps\pvpn.bat
 if "%privappch%"=="3" start Apps\bit.bat
 if "%privappch%"=="4" start Apps\exf.bat
+if "%privappch%"=="5" start Apps\bwd.bat
 goto privapps
 
 :gameapps
@@ -1347,4 +1349,4 @@ echo  Disclaimers:
 echo.
 echo  - There are secret commands you can access by typing "sc" in the main menu.
 echo  - If any app installers or tools don't work, please contact me on github: https://github.com/SchooiCodes/smt/issues
-echo.
+echo. 
