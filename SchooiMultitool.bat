@@ -1088,10 +1088,13 @@ REM echo I had a lot of fun making this! (Yes, all %GOLD%%toolCount%%RESET% batc
 REM echo Check out the %CYAN%credits%RESET% or type "%CYAN%sc%RESET%" for secret commands on the main menu! :)
 REM echo Fun Fact: Almost all the tools are made by me! 
 echo.
-echo Update logs for the current update ID:%BRIGHT_GREEN2%
-type ..\updatelogs.txt
+echo Update logs for the current update ID:
+if /i not "%updtitle%"=="" echo %BRIGHT_GREEN2%Title%RESET%: %updtitle%
+if /i not "%upddesc%"=="" echo %BRIGHT_GREEN2%Description%RESET%: %upddesc%
 echo.%RESET%
 echo Check out the %BRIGHT_CYAN%credits%RESET%, and type "%BRIGHT_CYAN%sc%RESET%" on the main menu for %BRIGHT_CYAN%secret commands%RESET%! :)
+if "%inpath%"=="true" echo %GOLD%Did you know?%RESET% You can start %BRIGHT_CYAN%Schooi's Multitool%RESET% simply by running "%BRIGHT_CYAN%smt%RESET%" in %BRIGHT_CYAN%Command Prompt%RESET%!
+echo.
 echo https://github.com/%GRADIENT_GITHUB%/smt
 echo https://instagram.com/%GRADIENT_INSTAGRAM%
 echo https://tiktok.com/@%GRADIENT_TIKTOK%
@@ -1106,7 +1109,7 @@ set calced=1
 chcp 437 >nul
 for /f "tokens=* delims=" %%a in ('powershell -Command "(Get-Content ..\updatelogs.txt | Measure-Object -Line).Lines"') do set "updatelines=%%a"
 for /f "tokens=* delims=" %%a in ('powershell -NoProfile -Command "$sid=(whoami /user | Select-String 'S-1-\d+(-\d+)+' -AllMatches).Matches.Value; if($sid -match '^S-1-12-1-'){'Microsoft Account'}elseif((Get-CimInstance Win32_UserAccount | Where-Object {$_.Name -eq $env:USERNAME}).LocalAccount){'Local Account'}else{'Domain Account'}"') do set "accounttype=%%a"
-set /a infomode=32+%updatelines%
+set /a infomode=34+%updatelines%
 chcp 65001 >nul
 setlocal enabledelayedexpansion
 dir /s *.bat | findstr "File(s)">"%TEMP%\temp.txt"
@@ -1120,6 +1123,7 @@ echo %toolcount%>>"%TEMP%\toolnum.txt"
 endlocal
 FOR /F "tokens=* delims=" %%x in ('type "%TEMP%\toolnum.txt"') DO set "toolcount=%%x"
 del "%TEMP%\toolnum.txt"
+for /f "tokens=1,2 delims=\" %%g in ('type ..\updatelogs.txt') do set "updtitle=%%g" & set "upddesc=%%h"
 goto info
 
 :install
