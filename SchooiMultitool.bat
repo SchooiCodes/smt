@@ -750,7 +750,7 @@ if "%dangch%"=="8" cd Schnuker & start install.bat & cd..
 goto danger
 
 :Network
-if "%resizing%"=="true" mode con cols=80 lines=34
+if "%resizing%"=="true" mode con cols=80 lines=35
 title [SMT ^| %version%] Tools ^> Network
 cls
 call logo.bat
@@ -771,6 +771,7 @@ echo 9. Network Speedtest
 echo 10. Website Blocker
 echo 11. NS Lookupper
 echo 12. Internet Route Tracer
+echo 13. Network Resetter
 echo.
 set /p netch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%netch%"=="B" cls & goto tools
@@ -786,6 +787,7 @@ if "%netch%"=="9" start stcli.bat
 if "%netch%"=="10" start hfb.bat
 if "%netch%"=="11" start nsl.bat
 if "%netch%"=="12" start trt.bat
+if "%netch%"=="13" start netres.bat
 goto Network
 
 REM :Performance

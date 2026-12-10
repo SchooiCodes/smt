@@ -1,1 +1,1 @@
-Revamped updatelog and versioning format \Updatelogs now revamped for better in-smt parsing, and updatelogs shifted from `d[date]c[random:~0,4]` to `[date:~4]@[time:~1,4]` for easier comprehension :) Also added a `smtinpath` hint in the info!
+Add network reset batch utility \Add an administrator-elevated script to reset Windows network settings, flush caches, and renew the IP address. Very beta. 2am and I have epipeficitis. Will improve! (gotta deliver to the users)
