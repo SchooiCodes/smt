@@ -1,1 +1,1 @@
-Add network reset batch utility \Add an administrator-elevated script to reset Windows network settings, flush caches, and renew the IP address. Very beta. 2am and I have epipeficitis. Will improve! (gotta deliver to the users)
+Improve network reset script flow \Fix elevation relaunch and working-directory handling, streamline reset output, and prompt users to restart when the operations finish.

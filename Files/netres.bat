@@ -1,11 +1,11 @@
 @echo off
 fltmc >nul 2>&1 || (
-    PowerShell Start -Verb RunAs '%0' 2> nul || (
-        >nul pause && exit 1
+    PowerShell -NoProfile -Command "Start-Process -FilePath '%~f0' -Verb RunAs" 2>nul || (
+        >nul pause & exit /b 1
     )
-    exit 0
+    exit /b 0
 )
-cd %~dp0
+cd /d "%~dp0"
 title Network Resetter ^| SMT
 cls
 if exist logo.bat call logo.bat & echo.
@@ -14,28 +14,28 @@ echo ================
 echo Press any key to perform the operations..
 pause >nul
 echo.
-echo [1/10] Releasing IP address...
-ipconfig /release
-echo [2/10] Resetting Winsock catalog...
+echo [1/8] Releasing IP address...
+ipconfig /release >nul 2>&1
+echo [2/8] Resetting Winsock catalog...
 netsh winsock reset
-echo [3/10] Resetting TCP/IP stack...
+echo [3/8] Resetting TCP/IP stack...
 netsh int ip reset
-echo [4/10] Resetting IPv4 settings...
-netsh int ipv4 reset
-echo [5/10] Resetting IPv6 settings...
-netsh int ipv6 reset
-echo [6/10] Flushing DNS cache...
+echo [4/8] Flushing DNS cache...
 ipconfig /flushdns
-echo [7/10] Re-registering DNS...
+echo [5/8] Re-registering DNS...
 ipconfig /registerdns
-echo [8/10] Clearing ARP cache...
+echo [6/8] Clearing ARP cache...
 arp -d *
-echo [9/10] Reloading NetBIOS name cache...
+echo [7/8] Reloading NetBIOS name cache...
 nbtstat -R
 nbtstat -RR
-echo [10/10] Renewing IP address...
-ipconfig /renew
+echo [8/8] Renewing IP address...
+ipconfig /renew >nul 2>&1
 echo.
-echo Finished. Restart your PC to apply the Winsock and TCP/IP resets.
-pause
+echo Finished. A restart is required to apply the Winsock and TCP/IP resets.
+echo (An "Access is denied" line during the TCP/IP reset is normal.)
+echo.
+choice /c YN /m "Restart now"
+if errorlevel 2 exit /b 0
+shutdown /r /t 5
 exit
