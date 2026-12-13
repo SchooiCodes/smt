@@ -1,1 +1,1 @@
-Improve network reset script flow \Fix elevation relaunch and working-directory handling, streamline reset output, and prompt users to restart when the operations finish.
+Massive revamp to the Computer Error Checker :) \Update `suc.bat` to collect storage, servicing, event, and system-state diagnostics, with optional repair steps and timestamped logs. Ignore generated logs and the `Files/ces` output directory.

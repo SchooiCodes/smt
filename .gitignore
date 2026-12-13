@@ -9,3 +9,6 @@ Files/Get-ServerJar.ps1
 /Files/credentials
 /Files/tron*
 Files/MegaTemp_Rust.exe
+*.log
+Files/battery-report.html
+/Files/ces
