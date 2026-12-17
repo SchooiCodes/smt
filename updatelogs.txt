@@ -1,1 +1,1 @@
-Massive revamp to the Computer Error Checker :) \Update `suc.bat` to collect storage, servicing, event, and system-state diagnostics, with optional repair steps and timestamped logs. Ignore generated logs and the `Files/ces` output directory.
+Added DDU via Guru3D

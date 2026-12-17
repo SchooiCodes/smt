@@ -465,6 +465,7 @@ echo 9. Scoop (package manager) %findstring%
 echo 10. Process Hacker %findstring%
 echo 11. RustDesk %findstring%
 echo 12. AnyDesk %findstring%
+echo 13. Display Driver Uninstaller %findstring%
 echo.
 set /p sysappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%sysappch%"=="B" cls & goto apps
@@ -480,6 +481,7 @@ if "%sysappch%"=="9" start Apps\getscoop.bat
 if "%sysappch%"=="10" start Apps\pch.bat
 if "%sysappch%"=="11" start Apps\rdk.bat
 if "%sysappch%"=="12" start Apps\adk.bat
+if "%sysappch%"=="13" start Apps\ddu.bat
 goto sysapps
 
 :twapps

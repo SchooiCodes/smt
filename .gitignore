@@ -12,3 +12,4 @@ Files/MegaTemp_Rust.exe
 *.log
 Files/battery-report.html
 /Files/ces
+/Files/Apps/DDU
