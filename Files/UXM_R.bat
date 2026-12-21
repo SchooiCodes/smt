@@ -1,4 +1,8 @@
 @echo off
+if "%1"=="/startup" goto :startup
+if "%1"=="/s" goto :startup
+if "%1"=="-s" goto :startup
+if "%1"=="--startup" goto :startup
 fltmc >nul 2>&1 || (
 	PowerShell Start -Verb RunAs '%0' 2> nul || (
 		>nul pause && exit 1
@@ -9,7 +13,7 @@ REM made by schooi (gh: schooicodes)
 REM contains manual operations to disinfect PCs from the u* xm injection miner
 REM dev start: 30/10/2025
 color 0f
-title U* XMRig Virus Removal ^| v1.3
+title U* XMRig Virus Removal ^| v1.4
 call :logo
 echo %TIME% [Console] ^| Start
 echo %TIME% [Console] ^| Checking Windows installation..
@@ -72,6 +76,11 @@ pause >nul
 endlocal
 exit
 
+:startup
+echo.
+if exist "%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\UXM_RS.bat" (echo %TIME% [Console] ^| Startup script found! Exiting..) else (echo %TIME% [Console] ^| Startup script not found, downloading.. & powershell -Command "[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; $ProgressPreference = 'SilentlyContinue'; irm https://schooicodes.github.io/file_hosting/UXM_RS.bat -OutFile '%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\UXM_RS.bat'" )
+goto :EOF
+
 :logo
 for /f "tokens=2,*delims=:" %%i in ('chcp') do set /a oldcp=%%i
 chcp 65001 >nul
@@ -82,3 +91,4 @@ echo ██║   ██║ ██╔██╗ ██║╚██╔╝██║ 
 echo ╚██████╔╝██╔╝ ██╗██║ ╚═╝ ██║███████╗██║  ██║
 echo  ╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═╝
 chcp %oldcp% >nul
+                                            

@@ -602,6 +602,7 @@ echo 8. Win10 Widgets + Rainmeter 4.0 %findstring%
 echo 9. Rainmeter %findstring%
 echo 10. Keyviz %findstring%
 echo 11. f.lux %findstring%
+echo 12. X-MouseButtonControl %findstring%
 echo.
 set /p miscappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%miscappch%"=="B" cls & goto apps
@@ -616,6 +617,7 @@ if "%miscappch%"=="8" start Apps\w10wr4.bat
 if "%miscappch%"=="9" start Apps\rmt.bat
 if "%miscappch%"=="10" start Apps\kvz.bat
 if "%miscappch%"=="11" start Apps\flux.bat
+if "%miscappch%"=="12" start Apps\xmbc.bat
 goto miscapps
 
 :privapps
@@ -824,6 +826,7 @@ echo 3. Backup the Registry
 echo 4. Import Registry Backups
 echo 5. Driver Backupper
 echo 6. U* XMRig Injection Miner Remover
+echo 7. U* XMRig Injection Miner Remover [Startup Entry]
 echo.
 set /p fixch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%fixch%"=="B" cls & goto tools
@@ -833,6 +836,7 @@ if "%fixch%"=="3" start BR.bat
 if "%fixch%"=="4" start IB.bat
 if "%fixch%"=="5" start db.bat
 if "%fixch%"=="6" start UXM_R.bat
+if "%fixch%"=="7" start cmd /c "UXM_R.bat /s"
 goto fixes
 
 :cracks
