@@ -605,6 +605,7 @@ echo 11. f.lux %findstring%
 echo 12. X-MouseButtonControl %findstring%
 echo 13. TinyTask %findstring%
 echo 14. GS AutoClicker %findstring%
+echo 15. OP AutoClicker %findstring%
 echo.
 set /p miscappch=%BRIGHT_GREEN%%username%@smt%RESET%:%BRIGHT_BLUE%~%BRIGHT_WHITE%$ 
 if /i "%miscappch%"=="B" cls & goto apps
@@ -622,6 +623,7 @@ if "%miscappch%"=="11" start Apps\flux.bat
 if "%miscappch%"=="12" start Apps\xmbc.bat
 if "%miscappch%"=="13" start Apps\tsk.bat
 if "%miscappch%"=="14" start Apps\gsc.bat
+if "%miscappch%"=="15" start Apps\opac.bat
 goto miscapps
 
 :privapps
